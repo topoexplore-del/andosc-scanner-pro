@@ -1,49 +1,29 @@
 {
-  "checked_at": "2026-12-02 07:57:16 (Hora Colombia)",
+  "checked_at": "2026-12-02 12:08:36 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
     "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 739.05,
-    "spy_sma200": 731.58,
-    "spy_vs_sma200_pct": 1.02,
-    "drawdown_52w_pct": -5.14,
+    "spy_price": 739.28,
+    "spy_sma200": 731.89,
+    "spy_vs_sma200_pct": 1.01,
+    "drawdown_52w_pct": -5.11,
     "realized_vol_20d": 32.2
   },
-  "confirmed": 3,
+  "confirmed": 2,
   "signals": [
     {
-      "ticker": "GWW",
-      "composite": 85,
+      "ticker": "CNI",
+      "composite": 74,
       "prob": 95,
-      "buffett": 70,
-      "mos": -78.5,
-      "rs_rank": 81,
+      "buffett": 65,
+      "mos": -55.2,
+      "rs_rank": 40,
       "zones": {
-        "entry": 1421.89,
-        "tp1": 1457.03,
-        "tp2": 1492.17,
-        "sl": 1369.18
-      },
-      "periods": [
-        "1 Semana",
-        "1 Mes",
-        "3 Meses",
-        "6 Meses"
-      ]
-    },
-    {
-      "ticker": "A",
-      "composite": 69,
-      "prob": 95,
-      "buffett": 85,
-      "mos": -68.7,
-      "rs_rank": 94,
-      "zones": {
-        "entry": 179.59,
-        "tp1": 185.14,
-        "tp2": 190.69,
-        "sl": 171.27
+        "entry": 128.51,
+        "tp1": 130.99,
+        "tp2": 133.47,
+        "sl": 124.79
       },
       "periods": [
         "1 Semana",
@@ -55,13 +35,13 @@
       "composite": 56,
       "prob": 95,
       "buffett": 35,
-      "mos": -86.2,
-      "rs_rank": 88,
+      "mos": -86.3,
+      "rs_rank": 47,
       "zones": {
-        "entry": 113.64,
-        "tp1": 117.98,
-        "tp2": 122.32,
-        "sl": 107.13
+        "entry": 115.19,
+        "tp1": 119.42,
+        "tp2": 123.65,
+        "sl": 108.84
       },
       "periods": [
         "1 Semana",
@@ -72,15 +52,15 @@
   ],
   "watchlist": [
     {
-      "ticker": "EOG",
+      "ticker": "APA",
       "failed": [
         "Entry Zones"
       ]
     },
     {
-      "ticker": "AEM",
+      "ticker": "BBY",
       "failed": [
-        "Radar"
+        "Analysis"
       ]
     },
     {
@@ -90,7 +70,13 @@
       ]
     },
     {
-      "ticker": "DECK",
+      "ticker": "CF",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
@@ -102,9 +88,9 @@
       ]
     },
     {
-      "ticker": "ACN",
+      "ticker": "NXPI",
       "failed": [
-        "Entry Zones"
+        "Radar"
       ]
     },
     {
@@ -132,31 +118,25 @@
       ]
     },
     {
+      "ticker": "ODFL",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "GRMN",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "FMX",
+      "ticker": "YMM",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "MMM",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
-      "ticker": "WM",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
-      "ticker": "ANET",
+      "ticker": "KEYS",
       "failed": [
         "Radar"
       ]
