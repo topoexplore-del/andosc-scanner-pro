@@ -1,29 +1,49 @@
 {
-  "checked_at": "2026-12-03 12:04:29 (Hora Colombia)",
+  "checked_at": "2026-12-03 16:18:09 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
     "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 739.62,
+    "spy_price": 739.27,
     "spy_sma200": 732.18,
-    "spy_vs_sma200_pct": 1.02,
-    "drawdown_52w_pct": -5.07,
+    "spy_vs_sma200_pct": 0.97,
+    "drawdown_52w_pct": -5.11,
     "realized_vol_20d": 31.5
   },
-  "confirmed": 2,
+  "confirmed": 3,
   "signals": [
+    {
+      "ticker": "APA",
+      "composite": 100,
+      "prob": 95,
+      "buffett": 95,
+      "mos": 12.6,
+      "rs_rank": 81,
+      "zones": {
+        "entry": 47.53,
+        "tp1": 49.18,
+        "tp2": 50.83,
+        "sl": 45.05
+      },
+      "periods": [
+        "1 Semana",
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
+      ]
+    },
     {
       "ticker": "CNI",
       "composite": 74,
       "prob": 95,
       "buffett": 65,
       "mos": -55.2,
-      "rs_rank": 40,
+      "rs_rank": 79,
       "zones": {
-        "entry": 128.51,
-        "tp1": 130.99,
-        "tp2": 133.47,
-        "sl": 124.79
+        "entry": 128.58,
+        "tp1": 131.01,
+        "tp2": 133.44,
+        "sl": 124.94
       },
       "periods": [
         "1 Semana",
@@ -31,20 +51,19 @@
       ]
     },
     {
-      "ticker": "EL",
-      "composite": 56,
+      "ticker": "DOCU",
+      "composite": 65,
       "prob": 95,
-      "buffett": 35,
-      "mos": -86.3,
-      "rs_rank": 47,
+      "buffett": 60,
+      "mos": -77.4,
+      "rs_rank": 99,
       "zones": {
-        "entry": 115.19,
-        "tp1": 119.42,
-        "tp2": 123.65,
-        "sl": 108.84
+        "entry": 80.16,
+        "tp1": 83.29,
+        "tp2": 86.42,
+        "sl": 75.47
       },
       "periods": [
-        "1 Semana",
         "3 Meses",
         "6 Meses"
       ]
@@ -52,15 +71,27 @@
   ],
   "watchlist": [
     {
-      "ticker": "APA",
+      "ticker": "NEM",
       "failed": [
-        "Entry Zones"
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AEM",
+      "failed": [
+        "Radar"
       ]
     },
     {
       "ticker": "BBY",
       "failed": [
         "Analysis"
+      ]
+    },
+    {
+      "ticker": "CTSH",
+      "failed": [
+        "Radar"
       ]
     },
     {
@@ -100,12 +131,6 @@
       ]
     },
     {
-      "ticker": "PDD",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "POWL",
       "failed": [
         "Radar"
@@ -131,12 +156,6 @@
     },
     {
       "ticker": "YMM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "KEYS",
       "failed": [
         "Radar"
       ]
