@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04 17:22:54 (Hora Colombia)",
+  "checked_at": "2026-12-04 22:10:18 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,30 +10,8 @@
     "drawdown_52w_pct": -6.55,
     "realized_vol_20d": 27.8
   },
-  "confirmed": 1,
-  "signals": [
-    {
-      "ticker": "FNV",
-      "composite": 85,
-      "prob": 95,
-      "buffett": 70,
-      "mos": -64.9,
-      "rs_rank": 66,
-      "zones": {
-        "entry": 259.59,
-        "tp1": 269.14,
-        "tp2": 278.69,
-        "sl": 245.26
-      },
-      "periods": [
-        "1 Semana",
-        "1 Mes",
-        "3 Meses",
-        "6 Meses",
-        "1 A\u00f1o"
-      ]
-    }
-  ],
+  "confirmed": 0,
+  "signals": [],
   "watchlist": [
     {
       "ticker": "EOG",
@@ -45,12 +23,6 @@
       "ticker": "APA",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "BBY",
-      "failed": [
-        "Analysis"
       ]
     },
     {
@@ -96,6 +68,12 @@
       ]
     },
     {
+      "ticker": "BBY",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
       "ticker": "POWL",
       "failed": [
         "Radar"
@@ -108,6 +86,12 @@
       ]
     },
     {
+      "ticker": "FNV",
+      "failed": [
+        "RS (r\u00e9gimen neutral)"
+      ]
+    },
+    {
       "ticker": "ODFL",
       "failed": [
         "Radar"
@@ -117,12 +101,6 @@
       "ticker": "GRMN",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "CSCO",
-      "failed": [
-        "Analysis"
       ]
     }
   ]
