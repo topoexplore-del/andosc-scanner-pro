@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10 00:32:39 (Hora Colombia)",
+  "checked_at": "2026-12-10 05:06:08 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,23 +10,73 @@
     "drawdown_52w_pct": -6.97,
     "realized_vol_20d": 26.5
   },
-  "confirmed": 0,
-  "signals": [],
+  "confirmed": 3,
+  "signals": [
+    {
+      "ticker": "AZN",
+      "composite": 75,
+      "prob": 95,
+      "buffett": 80,
+      "mos": -61.4,
+      "rs_rank": 87,
+      "zones": {
+        "entry": 187.38,
+        "tp1": 190.98,
+        "tp2": 194.58,
+        "sl": 181.98
+      },
+      "periods": [
+        "3 Meses"
+      ]
+    },
+    {
+      "ticker": "SHOP",
+      "composite": 75,
+      "prob": 95,
+      "buffett": 85,
+      "mos": -87.5,
+      "rs_rank": 92,
+      "zones": {
+        "entry": 151.62,
+        "tp1": 159.83,
+        "tp2": 168.04,
+        "sl": 139.31
+      },
+      "periods": [
+        "1 Semana",
+        "1 Mes",
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
+      ]
+    },
+    {
+      "ticker": "SPGI",
+      "composite": 64,
+      "prob": 95,
+      "buffett": 90,
+      "mos": -66.3,
+      "rs_rank": 83,
+      "zones": {
+        "entry": 471.83,
+        "tp1": 482.31,
+        "tp2": 492.79,
+        "sl": 456.11
+      },
+      "periods": [
+        "3 Meses"
+      ]
+    }
+  ],
   "watchlist": [
     {
-      "ticker": "EOG",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "CTSH",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "FOX",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "MU",
       "failed": [
         "Radar"
       ]
@@ -50,13 +100,19 @@
       ]
     },
     {
-      "ticker": "META",
+      "ticker": "NXPI",
       "failed": [
-        "RS (r\u00e9gimen neutral)"
+        "Radar"
       ]
     },
     {
-      "ticker": "STZ",
+      "ticker": "META",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
@@ -68,15 +124,9 @@
       ]
     },
     {
-      "ticker": "FNV",
+      "ticker": "YMM",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "CPAY",
-      "failed": [
-        "Analysis"
       ]
     },
     {
@@ -86,7 +136,13 @@
       ]
     },
     {
-      "ticker": "TRGP",
+      "ticker": "WCC",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "ABNB",
       "failed": [
         "Analysis"
       ]
