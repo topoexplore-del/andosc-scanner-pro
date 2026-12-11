@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11 02:29:32 (Hora Colombia)",
+  "checked_at": "2026-12-11 06:15:37 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,58 +10,20 @@
     "drawdown_52w_pct": -9.7,
     "realized_vol_20d": 27.6
   },
-  "confirmed": 3,
+  "confirmed": 1,
   "signals": [
     {
-      "ticker": "AZN",
+      "ticker": "GD",
       "composite": 75,
       "prob": 95,
-      "buffett": 80,
-      "mos": -61.4,
-      "rs_rank": 87,
+      "buffett": 50,
+      "mos": -47.9,
+      "rs_rank": 72,
       "zones": {
-        "entry": 187.38,
-        "tp1": 190.98,
-        "tp2": 194.58,
-        "sl": 181.98
-      },
-      "periods": [
-        "3 Meses"
-      ]
-    },
-    {
-      "ticker": "SHOP",
-      "composite": 75,
-      "prob": 95,
-      "buffett": 85,
-      "mos": -87.5,
-      "rs_rank": 92,
-      "zones": {
-        "entry": 151.62,
-        "tp1": 159.83,
-        "tp2": 168.04,
-        "sl": 139.31
-      },
-      "periods": [
-        "1 Semana",
-        "1 Mes",
-        "3 Meses",
-        "6 Meses",
-        "1 A\u00f1o"
-      ]
-    },
-    {
-      "ticker": "SPGI",
-      "composite": 64,
-      "prob": 95,
-      "buffett": 90,
-      "mos": -66.3,
-      "rs_rank": 83,
-      "zones": {
-        "entry": 471.83,
-        "tp1": 482.31,
-        "tp2": 492.79,
-        "sl": 456.11
+        "entry": 374.97,
+        "tp1": 382.0,
+        "tp2": 389.03,
+        "sl": 364.43
       },
       "periods": [
         "3 Meses"
@@ -76,31 +38,13 @@
       ]
     },
     {
-      "ticker": "MU",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "SHEL",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "COP",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "OKE",
-      "failed": [
-        "RS (r\u00e9gimen neutral)"
-      ]
-    },
-    {
-      "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
@@ -112,33 +56,15 @@
       ]
     },
     {
-      "ticker": "NXPI",
+      "ticker": "FNV",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "PDD",
+      "ticker": "CSCO",
       "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "YMM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "KEYS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "WCC",
-      "failed": [
-        "Radar"
+        "Analysis"
       ]
     },
     {
@@ -148,15 +74,51 @@
       ]
     },
     {
-      "ticker": "NUE",
+      "ticker": "PLTR",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "PLTR",
+      "ticker": "FTNT",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "NYT",
       "failed": [
         "Radar"
+      ]
+    },
+    {
+      "ticker": "SHOP",
+      "failed": [
+        "Entry Zones"
+      ]
+    },
+    {
+      "ticker": "DOCU",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "REGN",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "CMCSA",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "ICE",
+      "failed": [
+        "Analysis"
       ]
     }
   ]
