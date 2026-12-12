@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-12 02:25:49 (Hora Colombia)",
+  "checked_at": "2026-12-12 06:34:28 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,23 +10,45 @@
     "drawdown_52w_pct": -9.47,
     "realized_vol_20d": 27.7
   },
-  "confirmed": 1,
+  "confirmed": 2,
   "signals": [
     {
-      "ticker": "GD",
-      "composite": 75,
+      "ticker": "NYT",
+      "composite": 79,
       "prob": 95,
-      "buffett": 50,
-      "mos": -47.9,
-      "rs_rank": 72,
+      "buffett": 70,
+      "mos": -63.7,
+      "rs_rank": 73,
       "zones": {
-        "entry": 374.97,
-        "tp1": 382.0,
-        "tp2": 389.03,
-        "sl": 364.43
+        "entry": 73.23,
+        "tp1": 75.38,
+        "tp2": 77.53,
+        "sl": 70.01
       },
       "periods": [
-        "3 Meses"
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "SHOP",
+      "composite": 75,
+      "prob": 95,
+      "buffett": 85,
+      "mos": -88.2,
+      "rs_rank": 96,
+      "zones": {
+        "entry": 158.59,
+        "tp1": 167.56,
+        "tp2": 176.53,
+        "sl": 145.13
+      },
+      "periods": [
+        "1 Semana",
+        "1 Mes",
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
       ]
     }
   ],
@@ -38,25 +60,19 @@
       ]
     },
     {
-      "ticker": "SHEL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "OKE",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "META",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "FNV",
+      "ticker": "PDD",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "YMM",
       "failed": [
         "Radar"
       ]
@@ -68,45 +84,33 @@
       ]
     },
     {
-      "ticker": "ABNB",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
       "ticker": "PLTR",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "FTNT",
+      "ticker": "YUM",
       "failed": [
         "Analysis"
       ]
     },
     {
-      "ticker": "NYT",
+      "ticker": "RCL",
       "failed": [
-        "Radar"
+        "Analysis"
       ]
     },
     {
-      "ticker": "SHOP",
+      "ticker": "UDR",
       "failed": [
-        "Entry Zones"
+        "Analysis"
       ]
     },
     {
-      "ticker": "DOCU",
+      "ticker": "MTCH",
       "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "REGN",
-      "failed": [
-        "Radar"
+        "Analysis"
       ]
     },
     {
@@ -116,7 +120,25 @@
       ]
     },
     {
-      "ticker": "ICE",
+      "ticker": "SPOT",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "LPX",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "VMC",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "SLG",
       "failed": [
         "Analysis"
       ]
