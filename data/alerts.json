@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16 02:18:06 (Hora Colombia)",
+  "checked_at": "2026-12-16 04:45:56 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,101 +10,7 @@
     "drawdown_52w_pct": NaN,
     "realized_vol_20d": 28.0
   },
-  "confirmed": 2,
-  "signals": [
-    {
-      "ticker": "SHOP",
-      "composite": 75,
-      "prob": 95,
-      "buffett": 85,
-      "mos": -88.4,
-      "rs_rank": 98,
-      "zones": {
-        "entry": 161.57,
-        "tp1": 170.45,
-        "tp2": 179.33,
-        "sl": 148.25
-      },
-      "periods": [
-        "1 Semana",
-        "1 Mes",
-        "3 Meses",
-        "6 Meses",
-        "1 A\u00f1o"
-      ]
-    },
-    {
-      "ticker": "GD",
-      "composite": 75,
-      "prob": 95,
-      "buffett": 50,
-      "mos": -47.3,
-      "rs_rank": 70,
-      "zones": {
-        "entry": 370.85,
-        "tp1": 377.63,
-        "tp2": 384.41,
-        "sl": 360.68
-      },
-      "periods": [
-        "3 Meses"
-      ]
-    }
-  ],
-  "watchlist": [
-    {
-      "ticker": "FOX",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "META",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PDD",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "KEYS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "NYT",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AMGN",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
-      "ticker": "YUM",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
-      "ticker": "CMCSA",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "LOAR",
-      "failed": [
-        "Analysis"
-      ]
-    }
-  ]
+  "confirmed": 0,
+  "signals": [],
+  "watchlist": []
 }
