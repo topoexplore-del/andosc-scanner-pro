@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-15 10:48:49 (Hora Colombia)",
+  "checked_at": "2026-12-16 02:18:06 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 695.35,
-    "spy_sma200": 733.4,
-    "spy_vs_sma200_pct": -5.19,
-    "drawdown_52w_pct": -10.75,
-    "realized_vol_20d": 27.3
+    "spy_price": NaN,
+    "spy_sma200": NaN,
+    "spy_vs_sma200_pct": NaN,
+    "drawdown_52w_pct": NaN,
+    "realized_vol_20d": 28.0
   },
   "confirmed": 2,
   "signals": [
@@ -72,12 +72,6 @@
     },
     {
       "ticker": "KEYS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PLTR",
       "failed": [
         "Radar"
       ]
