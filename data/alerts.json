@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17 19:16:10 (Hora Colombia)",
+  "checked_at": "2026-12-17 20:06:25 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -22,6 +22,12 @@
     {
       "ticker": "MU",
       "failed": [
+        "RS (r\u00e9gimen neutral)"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
         "Radar"
       ]
     },
@@ -32,7 +38,19 @@
       ]
     },
     {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "PDD",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "TER",
       "failed": [
         "Radar"
       ]
@@ -47,12 +65,6 @@
       "ticker": "KEYS",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "CSCO",
-      "failed": [
-        "Analysis"
       ]
     },
     {
@@ -80,27 +92,15 @@
       ]
     },
     {
-      "ticker": "SHOP",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "YUM",
+      "ticker": "FTNT",
       "failed": [
         "Analysis"
       ]
     },
     {
-      "ticker": "REGN",
+      "ticker": "MPWR",
       "failed": [
         "Radar"
-      ]
-    },
-    {
-      "ticker": "DPZ",
-      "failed": [
-        "Analysis"
       ]
     }
   ]
