@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18 19:09:10 (Hora Colombia)",
+  "checked_at": "2026-12-18 20:01:01 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -10,11 +10,57 @@
     "drawdown_52w_pct": -6.64,
     "realized_vol_20d": 29.9
   },
-  "confirmed": 0,
-  "signals": [],
+  "confirmed": 1,
+  "signals": [
+    {
+      "ticker": "SHOP",
+      "composite": 75,
+      "prob": 95,
+      "buffett": 85,
+      "mos": -88.6,
+      "rs_rank": 98,
+      "zones": {
+        "entry": 163.98,
+        "tp1": 172.82,
+        "tp2": 181.66,
+        "sl": 150.72
+      },
+      "periods": [
+        "1 Semana",
+        "1 Mes",
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
+      ]
+    }
+  ],
   "watchlist": [
     {
       "ticker": "SMCI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "SQM",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "VLO",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NEM",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AEM",
       "failed": [
         "Radar"
       ]
@@ -29,6 +75,12 @@
       "ticker": "MU",
       "failed": [
         "RS (r\u00e9gimen neutral)"
+      ]
+    },
+    {
+      "ticker": "OKE",
+      "failed": [
+        "Radar"
       ]
     },
     {
@@ -50,7 +102,7 @@
       ]
     },
     {
-      "ticker": "PDD",
+      "ticker": "STRL",
       "failed": [
         "Radar"
       ]
@@ -68,37 +120,7 @@
       ]
     },
     {
-      "ticker": "YMM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "KEYS",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ANET",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AVGO",
+      "ticker": "VICR",
       "failed": [
         "Radar"
       ]
