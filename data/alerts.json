@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22 20:06:38 (Hora Colombia)",
+  "checked_at": "2026-12-22 20:48:17 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -28,7 +28,7 @@
     {
       "ticker": "MU",
       "failed": [
-        "RS (r\u00e9gimen neutral)"
+        "Radar"
       ]
     },
     {
@@ -38,61 +38,67 @@
       ]
     },
     {
+      "ticker": "BVN",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "VLO",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NEM",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AEM",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "AA",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "CTSH",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "FOX",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "SHEL",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "OKE",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "TSM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "NXPI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "POWL",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ANET",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "MPWR",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AMD",
       "failed": [
         "Radar"
       ]
