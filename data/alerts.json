@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23 20:13:37 (Hora Colombia)",
+  "checked_at": "2026-12-23 20:55:09 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -32,13 +32,7 @@
       ]
     },
     {
-      "ticker": "BVN",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "SNDK",
+      "ticker": "EOG",
       "failed": [
         "Radar"
       ]
@@ -86,19 +80,25 @@
       ]
     },
     {
+      "ticker": "COP",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "OKE",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "TSM",
+      "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "AMAT",
+      "ticker": "META",
       "failed": [
         "Radar"
       ]
