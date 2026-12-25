@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24 20:07:42 (Hora Colombia)",
+  "checked_at": "2026-12-24 20:51:34 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
@@ -32,12 +32,6 @@
       ]
     },
     {
-      "ticker": "EOG",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
       "ticker": "VLO",
       "failed": [
         "Radar"
@@ -62,13 +56,13 @@
       ]
     },
     {
-      "ticker": "CTSH",
+      "ticker": "FOX",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "FOX",
+      "ticker": "PBR",
       "failed": [
         "Radar"
       ]
@@ -92,13 +86,19 @@
       ]
     },
     {
+      "ticker": "TSM",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
       "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "META",
+      "ticker": "NXPI",
       "failed": [
         "Radar"
       ]
